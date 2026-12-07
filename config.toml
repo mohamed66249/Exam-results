@@ -1,0 +1,5 @@
+[functions.teacher-portal]
+verify_jwt = false
+
+[functions.student-result]
+verify_jwt = false
